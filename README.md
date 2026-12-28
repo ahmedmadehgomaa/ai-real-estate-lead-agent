@@ -10,6 +10,20 @@ The agent interacts with users via Telegram, collects structured data conversati
 
 ---
 
+## Real estate lead qualification
+
+Telegram agent for collecting property requirements, qualifying leads and scheduling meetings.
+
+**Start here** · `Workflows` · `prompts`
+
+### Suggested check with demo data
+
+A buyer asks for an apartment without specifying a budget. Check whether the agent asks for missing requirements and avoids treating an incomplete inquiry as a qualified lead.
+
+This is a suggested test, not a reported outcome.
+
+[Project walkthrough](https://ai.ahmed-madeh-8658.chatgpt.site/projects/real-estate/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=project_real-estate)
+
 ## Key Capabilities
 
 ### Conversational Data Collection
